@@ -1,0 +1,24 @@
+@meta DataConst
+@endl
+@class Main
+@endl
+@class resizes
+    @int minHeight 30
+    @int currentWidth 80
+    @boolean onfResizeAuto true
+    @int currentHeight 40
+    @int minWidth 120
+@endl
+@class console
+    @int maxBufferConsole 100
+@endl
+@class main
+    @string versionProgram "1.0.0"
+    @int build 3628
+    @string dateReliase "30.12.2026"
+    @string dateCreate "19.09.2026"
+@endl
+@class pathConfig
+    @string path "null"
+    @boolean autoGetPath true
+@endl
