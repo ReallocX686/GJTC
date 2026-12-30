@@ -1,3 +1,3 @@
 # GJTC
 JGTC (JavaGraphicsTerminalCommand)
-for Linux and Windows
+<p>for Linux and Windows</p>
