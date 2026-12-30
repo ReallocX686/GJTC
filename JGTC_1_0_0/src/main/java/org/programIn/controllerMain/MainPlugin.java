@@ -739,7 +739,7 @@ public final class MainPlugin extends ConsoleApiClassMain {
         outInfoPathApp.setWriterViewOnf(false);
         ThisView[16] = outInfoPathApp;
 
-        canvas.createText(1, 21, "© i539/i686 2026-2027", colorANSI.BLUE, colorANSI.WHITE);
+        canvas.createText(1, 21, "© ReallocX686 2026-2027", colorANSI.BLUE, colorANSI.WHITE);
 
         TCanvas canvasOutInfoLogoOs = new TCanvas();
         canvasOutInfoLogoOs.setAll("", 1, 3, colorANSI.BLACK, colorANSI.WHITE, 33, 17, TCanvas.canvasWindowOnf.window, TCanvas.canvasStyle.line);
